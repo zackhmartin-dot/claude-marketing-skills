@@ -1,5 +1,7 @@
 # Claude Marketing Skills
 
+[![validate-skills](https://github.com/zackhmartin-dot/claude-marketing-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/zackhmartin-dot/claude-marketing-skills/actions/workflows/validate.yml)
+
 A library of 17 original [Agent Skills](https://agentskills.io) for marketing analysis and creative work, written for Claude. Each skill is a folder with a `SKILL.md`: instructions, inputs, method, output format, and guardrails.
 
 Everything here is generic and written from scratch. Example brands and numbers are fictional.
