@@ -24,7 +24,7 @@ Clean attribution starts with consistent names. This skill defines a standard, c
 5. **Lint the list.** Flag every violation with the rule it broke and the corrected value.
 6. **Output** the standard, the lint results, and a corrected list.
 
-## Default rules (CUSTOMIZE)
+## Default rules (defaults, adjust to the team)
 
 - Lowercase only
 - Allowed characters: letters, numbers, hyphens, underscores
@@ -67,6 +67,24 @@ Recommended next steps
 | Old campaign name | New campaign name | Status | Note |
 |---|---|---|---|
 ```
+
+## Worked example (fictional rows)
+
+Standard: source from a fixed list (`meta`, `google`), medium from a fixed list (`paid_social`, `cpc`), campaign `yyyymm_objective_audience_offer`.
+
+```
+| Row | Field | Issue | Original | Corrected |
+|---|---|---|---|---|
+| 1 | source | Capital letter, not in the dictionary | Facebook | meta |
+| 1 | medium | Space and capital | Paid Social | paid_social |
+| 1 | campaign | Special character, no pattern | Spring Sale! | 202603_sales_all_spring |
+| 2 | all | Valid | google / cpc / 202603_leads_smb_demo | unchanged |
+| 3 | source | Ambiguous, could be one of several platforms | fb | ask: is this meta? |
+
+Summary: 3 rows checked, 1 failing, 1 needs an answer, 1 valid.
+```
+
+Row 2 is left alone because it already follows the standard.
 
 ## Before you answer
 
