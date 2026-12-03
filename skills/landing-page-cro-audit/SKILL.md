@@ -17,6 +17,8 @@ Find the highest-value reasons visitors do not convert and turn them into testab
 4. The offer, price, and what the visitor must do
 5. Form fields or checkout steps
 
+If the traffic source or the analytics are missing, ask one question. If neither can be supplied, audit the page alone and mark every finding "no data" under Evidence.
+
 ## Method
 
 1. **Message match.** Does the page continue the promise of the ad or link that brought the visitor? Compare headline, offer, and imagery.
@@ -78,6 +80,24 @@ Score each hypothesis 1 to 10 on Impact, Confidence, and Ease. Average. Show the
 ## Mobile checks
 
 Tap targets large enough to hit, text readable without zoom, sticky elements not covering content, form uses the right input types, and the first screen contains the offer and action.
+
+## Worked example (fictional page)
+
+Page: Lumen Tutors. The ad promises "free first lesson". Analytics: 60% of visits are mobile, mobile converts at 1.1%, desktop at 3.4%.
+Blended rate = 0.6 x 1.1 + 0.4 x 3.4 = 2.0%, which hides the mobile gap.
+
+```
+Summary: the page does not continue the ad's promise, and mobile visitors face a 9-field form.
+
+| ID | Area | Observation | Evidence | Why it matters | Severity |
+|---|---|---|---|---|---|
+| F1 | Message match | Headline reads "Online Tutoring Solutions", no mention of a free lesson | Ad text vs. page screenshot | Visitor cannot confirm the offer | High |
+| F2 | Friction | 9 form fields on mobile | Mobile screenshot | Matches the 1.1% vs. 3.4% gap | High |
+
+| Rank | Hypothesis | Change | Metric | Effort | Impact / Confidence / Ease | Avg |
+|---|---|---|---|---|---|---:|
+| 1 | Matching the ad headline raises mobile conversion | Headline "Your first lesson is free" | Mobile conversion rate | Low | 8 / 7 / 9 | 8.0 |
+```
 
 ## Before you answer
 
