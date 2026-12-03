@@ -80,6 +80,21 @@ Impact (1 to 5) x Confidence (1 to 5) / Effort (1 to 5). Show the three inputs. 
 
 For a site change: map old to new URLs, check every top-traffic old URL returns a single 301 to its closest equivalent, check canonical and sitemap use new URLs, compare indexed counts weekly, and watch impressions before clicks.
 
+## Worked example (fictional site)
+
+Search Console export, last 28 days. Query "linen shirt care guide": 4,200 impressions, average position 11.3, CTR 0.8%, so about 34 clicks.
+
+```
+| ID | Area | Finding | Evidence | Impact | Confidence | Effort | Fix |
+|---|---|---|---|---|---|---|---|
+| S1 | Opportunity | Query sits at the bottom of page 2 with a weak title | /care-guide, 4,200 impressions, position 11.3, CTR 0.8% | 4 | 3 | 2 | Rewrite the title to match the query, add a short answer block above the fold |
+
+Priority = Impact x Confidence / Effort = 4 x 3 / 2 = 6.0
+Measurement plan: watch clicks and position for this query for 4 weeks.
+```
+
+Describe the expected direction (more clicks if position improves), not a number.
+
 ## Before you answer
 
 - Every finding has a URL, count, or data row as evidence?
