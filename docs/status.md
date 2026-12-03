@@ -13,7 +13,7 @@ Last updated: 2026-12-03. Read this before judging the repo.
 ## Not verified
 
 - **Skill behavior in the Claude app has not been tested.** The skills are written to the published format and structured with care, but nobody has yet run all 18 against real inputs and graded the outputs. `docs/testing-skills.md` is the test plan. The result columns are blank on purpose.
-- `skill-auditor` has never been run on a real skill library. Its example is hand-written and its rubric scores are reading-based by design. Its first mechanical pass over this library flagged seven skills with no worked example and `ad-copy-writer` with only two rules. Those are real, low-severity findings, not yet acted on.
+- `skill-auditor` has been run once on this library, by its author, by reading the files. The scored result is in [`audit-report.md`](audit-report.md): 18 skills, mean 4.22 out of 5, no skill above 3 on proof because no recorded runs exist. Its own example is hand-written. Nine small findings from that audit are listed there as proposed, not yet applied.
 - The files in `examples/` are hand-written to show the intended output format. They are not recorded model outputs. Each says so at the top.
 - Platform thresholds in `skills/paid-media-audit/platforms/` (for example learning-phase event counts) are heuristics from public sources and change often. Each file carries a date. Re-verify before quoting a number to a client.
 - `daily-inbox-triage` has never been run on a live mailbox. Its ranking logic is tested on a synthetic inbox only.
