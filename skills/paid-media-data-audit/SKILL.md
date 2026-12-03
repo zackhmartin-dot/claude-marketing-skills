@@ -45,7 +45,7 @@ Formulas: ROAS = revenue / spend. CPA = spend / conversions. Platform overlap = 
 ## Output format
 
 ```
-Trust rating: High / Medium / Low, with the reason
+Trust rating: High / Medium / Low, with the reason and the tolerance used
 
 Reconciliation table
 Findings (ranked): ID, issue, evidence, impact on decisions, fix, effort
@@ -79,6 +79,14 @@ Use this to turn a gap into a checklist. Directions are typical, not guaranteed.
 
 Backend: 400 orders, $30,000 revenue. Meta claims 260 conversions, Google claims 240, email platform claims 90.
 Sum of claims = 590. Overlap = (590 - 400) / 400 = 47.5%. Meta-reported ROAS cannot be summed with Google's. Rate trust **Medium-Low** for platform ROAS, **High** for backend totals. Use blended MER (backend revenue / total spend) for budget-level decisions and use platform numbers only to compare ads within a platform.
+
+## Trust rating
+
+- **High:** spend matches billing within the tolerance, platform conversions are at or below backend once overlap is explained, and the tracking checks pass.
+- **Medium:** one of those three fails, with a known cause that does not change the decision at hand.
+- **Low:** spend or conversions cannot be reconciled, or a core tracking check fails.
+
+State the tolerance used and whether the user set it or you assumed it.
 
 ## Before you answer
 
