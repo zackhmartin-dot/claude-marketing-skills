@@ -2,6 +2,8 @@
 
 These are my own ratings from reading each skill against one question: could someone use it cold and get a strong, checkable result? They are **not** test results. Nothing here has been graded against real inputs yet, and I will not give any skill a 10 until it has passed its row in [`testing-skills.md`](testing-skills.md). Until then, 9 is the ceiling.
 
+A separate, evidence-based pass on a 1 to 5 rubric is in [`audit-report.md`](audit-report.md). The two scales are not comparable.
+
 Average before the upgrade pass: **7.1**. After: **8.7**.
 
 What every skill was missing in the first version: a worked example, a pre-answer self-check, and a clear "use something else when" handoff. All 18 now have the last two. Worked examples were added where numbers or format make the skill clearer.
