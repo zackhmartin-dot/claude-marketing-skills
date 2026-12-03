@@ -31,7 +31,7 @@ Create a baseline of how AI answer engines describe and cite a brand, find gaps,
    - Structured data that matches visible content
    - Third-party presence: reviews, directories, and credible mentions
    - Freshness of key pages
-8. **Recommend.** Rank fixes by expected effect and effort. Include a retest schedule.
+7. **Recommend.** Rank fixes by expected effect and effort. Include a retest schedule.
 
 ## Output format
 
@@ -88,6 +88,20 @@ Three claims that must appear correctly:
 Common wrong facts to watch for:
 Competitors to track:
 ```
+
+## Worked example (fictional brand)
+
+Brand: Tallybox, project software for small agencies. Entity fact: "no free plan, 14-day trial". Query: "best project tool for small agencies". 6 runs on one engine, fresh sessions, logged out, 2026-12-03.
+
+```
+| Query | Type | Engine | Runs | Mentioned | Cited | Accurate | Competitors shown |
+|---|---|---|---:|---|---|---|---|
+| best project tool for small agencies | Category | Engine A | 6 | 2 of 6 | 0 of 6 | 1 partly right | Rivetly (5 of 6) |
+
+Inaccuracy: in one run the engine said Tallybox has a free plan. Correct fact: 14-day trial, no free plan. Fix: state the pricing model in one sentence at the top of the pricing page.
+```
+
+Report "mentioned in 2 of 6 runs", not "33%", and note that one engine and one query are a sample, not a ranking.
 
 ## Before you answer
 
