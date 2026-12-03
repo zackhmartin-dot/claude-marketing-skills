@@ -1,8 +1,6 @@
 # Claude Marketing Skills
 
-[![validate-skills](https://github.com/zackhmartin-dot/claude-marketing-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/zackhmartin-dot/claude-marketing-skills/actions/workflows/validate.yml)
-
-A library of 17 original [Agent Skills](https://agentskills.io) for marketing analysis and creative work, written for Claude. Each skill is a folder with a `SKILL.md`: instructions, inputs, method, output format, and guardrails.
+A library of 18 original [Agent Skills](https://agentskills.io) for marketing analysis and creative work, written for Claude. Each skill is a folder with a `SKILL.md`: instructions, inputs, method, output format, and guardrails.
 
 Everything here is generic and written from scratch. Example brands and numbers are fictional.
 
@@ -51,6 +49,12 @@ Everything here is generic and written from scratch. Example brands and numbers 
 |---|---|
 | [`daily-inbox-triage`](skills/daily-inbox-triage/SKILL.md) | Scans a busy inbox each morning, filters bulk and handled mail, ranks what needs a reply by time sensitivity, stakes, sender, and directness, and shows the reasoning. Read-only. Flags scam patterns instead of ranking them |
 
+### Quality
+
+| Skill | What it does |
+|---|---|
+| [`skill-auditor`](skills/skill-auditor/SKILL.md) | Audits a set of skills: rates each 1 to 5 on eight dimensions with quoted evidence, asks for your ratings and clarifying questions where one falls short, suggests ranked fixes, writes a revamp, re-rates it, and updates only after you approve. Includes a tested lint script. See [`examples/skill-auditor-example.md`](examples/skill-auditor-example.md) |
+
 ### Intelligence
 
 | Skill | What it does |
@@ -78,7 +82,10 @@ Companion code for the measurement and inbox skills (a small MMM, a dashboard bu
 
 ```
 python3 scripts/validate_skills.py
+python3 -I -m unittest discover -s tests
 ```
+
+For a mechanical first look at any skill folder: `python3 skills/skill-auditor/scripts/lint_skill.py skills`.
 
 Runs on every push through GitHub Actions.
 
