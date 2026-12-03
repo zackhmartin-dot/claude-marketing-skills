@@ -112,4 +112,4 @@ Questions: <only if the answer would reorder the list>
 
 ## Use something else when
 
-The user wants to write a reply in their own voice at length: ask for voice samples and draft it as a separate task. The user wants a weekly summary of marketing numbers: `weekly-marketing-report`.
+The user wants a long reply written in their own voice: do it as a separate drafting task, using two or three of their sent emails as voice samples. The user wants meetings moved or booked: use their calendar, since this skill never changes anything. The user wants a weekly summary of marketing numbers: `weekly-marketing-report`.
