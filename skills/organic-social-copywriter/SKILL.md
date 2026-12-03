@@ -54,7 +54,7 @@ Suggest a visual or format for each post. Show how one idea becomes a post on an
 
 ### 7. Build the calendar
 
-Balance pillars across the period (CUSTOMIZE the mix), avoid repeating a format back to back, and leave room for timely posts. Note dependencies (assets, approvals).
+Balance pillars across the period (adjust the mix to the goal), avoid repeating a format back to back, and leave room for timely posts. Note dependencies (assets, approvals).
 
 ## Output format
 
@@ -74,6 +74,24 @@ Claims used (and source):
 
 Calendar
 | Date | Platform | Pillar | Topic | Format | Owner | Status |
+```
+
+## Worked example (fictional brand)
+
+Input: Northfield Linen, LinkedIn, pillar "proof", goal awareness. Source note: a customer's collar was mended free in month 14. Approved claim: free mending for two years. Voice card, two of five lines: short sentences; opens with a concrete moment, no emoji.
+
+```
+Post 1 | LinkedIn | Proof | Awareness
+Hook options: 1) "A collar came back frayed after 14 months." 2) "Mending is free for two years. Here is why." 3) "What a frayed collar teaches a shirt maker."  -> chosen: 1
+Draft:
+A collar came back frayed after 14 months.
+We mended it. No charge, no form.
+That is the promise: free mending for two years.
+Shirts wear out. How a brand handles it says more than the label does.
+Visual: close-up of the mended collar.
+Call to action: none, the post earns the follow on its own.
+Repurpose note: on Instagram, use the same photo with a one-line caption.
+Claims used: free mending for two years (approved claim)
 ```
 
 ## Before you answer
