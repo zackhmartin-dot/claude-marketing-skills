@@ -17,6 +17,8 @@ Make every test answer a question. Write down the decision rule before launching
 4. Traffic or spend available and the time window
 5. Constraints (budget cap, seasonality, other changes in flight)
 
+If the baseline is missing, ask for it. If traffic or the time window is unknown, run the size check at three assumed traffic levels and label each as an assumption.
+
 ## Method
 
 1. **Hypothesis.** "If we change X for audience Y, then metric Z will move in direction D, because R."
