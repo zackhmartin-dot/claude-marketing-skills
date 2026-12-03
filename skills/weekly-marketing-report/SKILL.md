@@ -1,6 +1,6 @@
 ---
 name: weekly-marketing-report
-description: Turn pasted weekly marketing metrics into a plain-language report with channel scorecard, calculations, likely causes labeled Known or Hypothesis, and ranked next actions. Use when the user pastes a table or CSV of performance data and wants a weekly or monthly summary.
+description: Turn pasted weekly marketing metrics into a plain-language report with channel scorecard, calculations, likely causes labeled Known or Hypothesis, and ranked next actions. Use when the user pastes a table or CSV of performance data and wants a weekly or monthly summary. Does not pull data from ad platforms or send the report.
 ---
 
 # Weekly Marketing Report
