@@ -86,6 +86,19 @@ In synthetic tests the companion `marketing-analytics-toolkit` model forecast he
 
 Adstock is carryover of ad effect into later weeks. Saturation is diminishing returns. Holdout is recent weeks left out of fitting to test forecasts. Contribution is revenue attributed to a channel.
 
+## Starting assumptions (heuristics, tune per account)
+
+These are starting points, not facts. Test two or three values per channel and keep the one with the lowest holdout error, as long as it makes business sense.
+
+| Setting | Starting point | Reasoning |
+|---|---|---|
+| Adstock decay, direct-response channels (search, shopping) | Low, about 0 to 0.3 per week | Effect is mostly immediate |
+| Adstock decay, awareness channels (video, audio, out of home) | Higher, about 0.4 to 0.7 per week | Effect lingers |
+| Saturation | A curve that flattens, with the half-saturation point near mid-range of observed spend | Diminishing returns are plausible, the exact shape is not identifiable from short data |
+| Baseline | Trend plus yearly seasonality plus a promo control | Prevents promos being credited to media |
+
+Say in the output which values were assumed and which were chosen by holdout error.
+
 ## Before you answer
 
 - Did you run the data readiness check first?
