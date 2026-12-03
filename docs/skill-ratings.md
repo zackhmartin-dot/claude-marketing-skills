@@ -4,7 +4,7 @@ These are my own ratings from reading each skill against one question: could som
 
 Average before the upgrade pass: **7.1**. After: **8.7**.
 
-What every skill was missing in the first version: a worked example, a pre-answer self-check, and a clear "use something else when" handoff. All 17 now have the last two. Worked examples were added where numbers or format make the skill clearer.
+What every skill was missing in the first version: a worked example, a pre-answer self-check, and a clear "use something else when" handoff. All 18 now have the last two. Worked examples were added where numbers or format make the skill clearer.
 
 | Skill | Before | After | Main shortfall found | What I changed | Why it is not a 10 |
 |---|---:|---:|---|---|---|
@@ -24,6 +24,7 @@ What every skill was missing in the first version: a worked example, a pre-answe
 | competitor-watch | 6 | 8.5 | No baseline format, no materiality filter, no unattended behavior | Rewritten: baseline file schema, per-source cadence, High/Medium/Low materiality rubric, unattended-run rules | Depends on what public sources currently show |
 | experiment-brief | 8 | 9 | Said "check sample size" without showing how | Added the sample size formula with a worked example (about 12,900 per group), sample ratio mismatch, peeking, multiple comparisons, novelty, result record | The formula is a planning estimate only |
 | landing-page-cro-audit | 7 | 8.5 | Findings were not organized by a lens | Added five lenses, segmentation rule, instrumentation and mobile checklists, ICE backlog | Judged from screenshots and descriptions, not live behavior |
+| **skill-auditor** (new) | n/a | 8 | n/a | Built with a rubric, a worked example, and a lint script with 17 unit tests. Its own lint passes with zero flags | Never run on a real library. Rubric scores are reading-based. Its proof dimension is capped at 3 by its own rules until a run is recorded |
 | **daily-inbox-triage** (new) | n/a | 8.5 | n/a | Built with a tested reference scorer and a 228-message synthetic inbox. See below | Not yet run against a live mailbox. Keyword scorer misses context |
 
 ## The new skill, honestly
