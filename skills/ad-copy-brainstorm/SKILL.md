@@ -17,6 +17,8 @@ Produce many distinct angles quickly, then narrow to the few worth testing. Outp
 4. Approved proof points and real customer language (reviews, support tickets, sales calls) if available
 5. Constraints (claims to avoid, brand voice, platform)
 
+If the product promise or the audience is missing, ask one question. If only proof points or customer language are missing, continue, say "no proof supplied", and list it under Gaps.
+
 ## Method
 
 1. List the audience's problems, desired outcomes, objections, and alternatives. Use their words where supplied.
@@ -44,8 +46,8 @@ Angle bank
 |---|---|---|---|---|---|
 
 Top 5 to test
-| Rank | Angle | Hypothesis | Metric to watch | Risk |
-|---|---|---|---|---|
+| Rank | Angle | Hypothesis | Learning / Fit / Ease (1-5) | Total | Metric to watch | Risk |
+|---|---|---|---|---:|---|---|
 
 Gaps: what we do not know about the audience that would sharpen these
 ```
@@ -77,6 +79,23 @@ Score each angle 1 to 5 on Learning value (what we learn if it wins or loses), F
 ## Banned patterns
 
 Fake urgency or scarcity, health or financial outcome promises, "are you struggling with..." copy that implies knowledge of a personal attribute, and vague superlatives.
+
+## Worked example (fictional brand)
+
+Input: Northfield Linen sells linen shirts at $98. Promise: shirts that last years. Audience: office workers whose shirts fray within a year. Awareness: knows the problem. Approved proof: free mending for two years.
+
+```
+| # | Family | Angle | Hook line | Belief targeted | Best for |
+|---|---|---|---|---|---|
+| 1 | Objection | Cheap shirts cost more over time | "Three $30 shirts, or one that lasts?" | Quality is not worth the price | Knows the problem |
+| 2 | Proof | Free mending | "We fix it free for two years." | It will fall apart | Compares solutions |
+
+| Rank | Angle | Hypothesis | L / F / E | Total | Metric | Risk |
+|---|---|---|---|---:|---|---|
+| 1 | Cost over time | If we lead with cost per year, click-through rises among price-wary visitors | 5 / 4 / 5 | 14 | CTR, cost per purchase | Reads as a price claim, needs the math in the ad |
+
+Gaps: we do not know how many buyers have tried mending services before.
+```
 
 ## Before you answer
 
