@@ -19,7 +19,7 @@ Turn a brief and a chosen angle into usable ad copy that respects platform limit
 6. Brand voice notes and words to avoid
 7. Landing page URL or description
 
-If approved claims are missing, write copy that makes no performance or outcome claims and say so.
+If approved claims are missing, write copy that makes no performance or outcome claims and say so. If the audience or call to action is missing, ask one question. Otherwise assume, and label the assumption in the brief recap.
 
 ## Method
 
@@ -50,14 +50,14 @@ Compliance flags
 Test plan: what each group tests, primary metric, minimum run time
 ```
 
-## Writing rules (CUSTOMIZE voice)
+## Writing rules (defaults; the user's voice notes override them)
 
 - Lead with the reader's problem or desired outcome, not the brand.
 - One idea per line. Short sentences. Plain words.
 - Specific beats generic. Use numbers only if they are in the approved claims.
 - One clear call to action.
 - Avoid hype words ("revolutionary," "game-changing," "best-in-class") and filler openers.
-- Avoid em dashes.
+- Follow the user's punctuation and style notes. With none, use plain punctuation.
 
 ## Compliance rules
 
@@ -71,6 +71,8 @@ Test plan: what each group tests, primary metric, minimum run time
 
 - Do not publish, schedule, or upload anything. Return text only.
 - Ask for current platform specs if the spec file does not cover the placement.
+- Do not state a character limit as fact unless `platforms/specs.md` lists it as verified. Otherwise mark it "verify".
+- Never predict or report performance. A variant is a hypothesis until it is tested.
 
 ## Before you answer (self-check loop)
 
