@@ -53,7 +53,7 @@ Everything here is generic and written from scratch. Example brands and numbers 
 
 | Skill | What it does |
 |---|---|
-| [`skill-auditor`](skills/skill-auditor/SKILL.md) | Audits a set of skills: rates each 1 to 5 on eight dimensions with quoted evidence, asks for your ratings and clarifying questions where one falls short, suggests ranked fixes, writes a revamp, re-rates it, and updates only after you approve. Includes a tested lint script. See [`examples/skill-auditor-example.md`](examples/skill-auditor-example.md) |
+| [`skill-auditor`](skills/skill-auditor/SKILL.md) | Audits a set of skills: rates each 1 to 5 on eight dimensions with quoted evidence, asks for your ratings and clarifying questions where one falls short, suggests ranked fixes, writes a revamp, re-rates it, and updates only after you approve. Includes a tested lint script. See [`examples/skill-auditor-example.md`](examples/skill-auditor-example.md) and the first audit of this library in [`docs/audit-report.md`](docs/audit-report.md) |
 
 ### Intelligence
 
