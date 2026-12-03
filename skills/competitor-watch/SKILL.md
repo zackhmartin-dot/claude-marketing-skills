@@ -103,6 +103,26 @@ Write the report to the named location, flag any High change at the top, and nev
 - Do not report rumors or unverified claims as facts.
 - Scheduling belongs to the user's own scheduler. This skill does not set up accounts or send messages.
 
+## Worked example (fictional competitor)
+
+Baseline for Harbor CRM: pricing_summary "Starter $29, Team $79 per user per month", home_headline "CRM for small teams".
+
+This run: the Team plan now shows $99, and the home headline reads "CRM for growing sales teams".
+
+```
+Week of 2026-12-07: Harbor CRM raised its Team plan 25%.
+
+| Competitor | Date seen | What changed | Source URL | Materiality | Confidence | So what |
+|---|---|---|---|---|---|---|
+| Harbor CRM | 2026-12-07 | Team plan $79 to $99 (+25%) | harborcrm.example/pricing | High | Observed | Our Team plan is now the cheaper option, so test a comparison line |
+| Harbor CRM | 2026-12-07 | Headline moved from "small teams" to "growing sales teams" | harborcrm.example | Medium | Observed | Possible move up-market. Watch next run |
+
+Low-importance changes: 2 footer copy edits.
+Log entry appended: yes, competitor-log.md
+```
+
+The headline change is Medium, and "possible move up-market" stays labeled as a watch item until a second signal such as hiring or new case studies appears.
+
 ## Before you answer
 
 - Is every listed change tied to a dated source URL?
