@@ -17,6 +17,8 @@ Generate creative concepts that are meaningfully different from each other, so t
 4. Brand constraints (style, colors, people on camera, music rights)
 5. Production capacity (in-house, creators, stock, none)
 
+If the product, audience, or platform is missing, ask one question. If existing performance is missing, say "no history supplied" and treat every concept as untested.
+
 ## Method
 
 1. Review what already exists. List the concepts in use. Resizes of one idea count as one concept.
@@ -42,7 +44,7 @@ Concept bank
 Diversity matrix (format x angle) with gaps marked
 
 Top 5 to produce first
-| Rank | Concept | Hypothesis | Success metric | Why now |
+| Rank | Concept | Hypothesis | I / C / E (1-10) | Avg | Success metric | Why now |
 
 Refresh plan: when to replace creative, and what signals trigger it
 ```
@@ -73,6 +75,23 @@ Score each concept 1 to 10 on Impact (if it works), Confidence (evidence it will
 ## Refresh triggers (starting heuristics, tune per account)
 
 Plan a replacement when, for the same creative, frequency is climbing while click-through rate falls and cost per result rises over consecutive weeks. Do not set a fixed day count. Fatigue depends on audience size and spend.
+
+## Worked example (fictional brand)
+
+Input: Northfield Linen, cold audience, TikTok and Meta. Existing creative: one static of a collar close-up, so one concept in use.
+
+```
+| # | Concept | Format | Angle | Hook | Stage | Platform fit | Effort |
+|---|---|---|---|---|---|---|---|
+| 1 | The shirt that frayed | UGC talking head | Problem | Creator holds a frayed collar to camera | Cold | TikTok, Reels | Low |
+| 2 | Old way vs. mended | Side by side | Proof | Two collars, one mended, no voiceover | Warm | Meta feed | Medium |
+
+| Rank | Concept | Hypothesis | I / C / E | Avg | Metric | Why now |
+|---|---|---|---|---:|---|---|
+| 1 | The shirt that frayed | A relatable problem hook beats the static on thumb-stop rate | 7 / 6 / 8 | 7.0 | 3-second view rate | Only one concept is live |
+```
+
+The existing static and a resized version of it count as one concept, so concept 1 adds a new format and a new angle.
 
 ## Before you answer
 
