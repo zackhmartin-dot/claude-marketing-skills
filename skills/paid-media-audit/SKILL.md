@@ -121,6 +121,20 @@ Expected effect is directional (reduces waste, improves signal). Do not promise 
 
 Then state the one cross-platform finding that matters most: overlapping audiences, double-counted conversions, or budget sitting in the weakest platform.
 
+## Worked example (fictional Meta account)
+
+Scores with weights: Tracking 4 (20), Creative 5 (20), Budget and bidding 7 (15), Structure 6 (10), Audiences 6 (10), Landing page 5 (10), Reporting 4 (10). Delivery health: Not scored, no delivery data supplied.
+
+Weighted sum = 8.0 + 10.0 + 10.5 + 6.0 + 6.0 + 5.0 + 4.0 = 49.5 out of 95. Rescaled to 100: 49.5 / 95 = 52.
+
+```
+Account score: 52/100 (confidence: Medium), Delivery health not scored
+
+| ID | Area | Finding | Evidence | Severity | Fix | Effort |
+|---|---|---|---|---|---|---|
+| F1 | Tracking | Purchase counted by pixel and server events without deduplication | Platform 312 purchases vs. 241 backend orders, 29% over | Critical | Send a shared event ID with both events | Medium |
+```
+
 ## Before you answer
 
 - Does the total equal the weighted sum shown in the table?
