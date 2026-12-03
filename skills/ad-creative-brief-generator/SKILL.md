@@ -18,6 +18,8 @@ Give a designer, editor, or creator everything needed to produce a concept witho
 5. Brand assets, tone, and restrictions
 6. Deadline and who produces it
 
+If the concept, platform, or approved claims are missing, ask one question. If brand assets or the deadline are missing, continue and list them as open items in the asset checklist.
+
 ## Method
 
 1. State the single goal of the ad and the one thing the viewer should remember.
