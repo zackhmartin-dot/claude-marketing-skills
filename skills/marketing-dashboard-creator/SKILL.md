@@ -17,6 +17,8 @@ Turn raw metrics into a dashboard that answers specific decisions, not one that 
 4. Targets, if any
 5. Output target: standalone HTML file, spreadsheet, or a spec for a BI tool
 
+If there is no data or column list, ask for one and stop, because nothing can be built or verified without it. If targets or the business model are missing, assume, show the assumption on the dashboard, and continue.
+
 ## Method
 
 1. **Start from decisions.** List the three to five questions the dashboard must answer (Are we on pace? Which channel is least efficient? What changed this week?).
